@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive icon: background is a solid colour matching the dark corners of
+  Icon.png so any mask shape (circle, squircle, teardrop) looks intentional.
+  Foreground is inset so the art is fully visible under every mask.
+  14 % inset means the icon content sits well inside the safe zone.
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/launch_bg"/>
+    <foreground>
+        <inset
+            android:drawable="@drawable/ic_app_icon"
+            android:inset="14%" />
+    </foreground>
+</adaptive-icon>
